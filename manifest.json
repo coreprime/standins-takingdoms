@@ -1,0 +1,15 @@
+{
+ "format": "coreprime-standins",
+ "formatVersion": 1,
+ "game": "takingdoms",
+ "title": "Total Annihilation: Kingdoms",
+ "featureIds": 479,
+ "tiers": {
+  "decal": 150,
+  "billboard": 312,
+  "model3d": 17
+ },
+ "models": 17,
+ "sprites": 446,
+ "contentHash": "sha256:8fa775a1d6bc07d031a7bf85912b4363cf66787dd867801e4743292e85b48047"
+}

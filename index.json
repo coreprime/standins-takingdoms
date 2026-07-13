@@ -1,0 +1,2401 @@
+{
+ "decalMaxWU": 15,
+ "features": {
+  "araambjungle": {
+   "height": 0,
+   "sprite": "aranoise_gaf_aranoise01",
+   "tier": "decal"
+  },
+  "araambseatown": {
+   "height": 0,
+   "sprite": "aranoise_gaf_aranoise01",
+   "tier": "decal"
+  },
+  "araambspooky": {
+   "height": 0,
+   "sprite": "aranoise_gaf_aranoise01",
+   "tier": "decal"
+  },
+  "araambtown": {
+   "height": 0,
+   "sprite": "aranoise_gaf_aranoise01",
+   "tier": "decal"
+  },
+  "araambwaves": {
+   "height": 0,
+   "sprite": "aranoise_gaf_aranoise01",
+   "tier": "decal"
+  },
+  "araambwind": {
+   "height": 0,
+   "sprite": "aranoise_gaf_aranoise01",
+   "tier": "decal"
+  },
+  "araambwoodland": {
+   "height": 0,
+   "sprite": "aranoise_gaf_aranoise01",
+   "tier": "decal"
+  },
+  "arabuild01": {
+   "height": 152,
+   "sprite": "arabuild_gaf_arabuild01",
+   "tier": "billboard"
+  },
+  "arabuild02": {
+   "height": 174,
+   "sprite": "arabuild_gaf_arabuild02",
+   "tier": "billboard"
+  },
+  "arabuild05": {
+   "height": 280,
+   "sprite": "arabuild_gaf_arabuild05",
+   "tier": "billboard"
+  },
+  "aracart01": {
+   "height": 60,
+   "sprite": "aramisc_gaf_aracart01",
+   "tier": "billboard"
+  },
+  "aracart02": {
+   "height": 80,
+   "sprite": "aramisc_gaf_aracart02",
+   "tier": "billboard"
+  },
+  "aracart03": {
+   "height": 76,
+   "sprite": "aramisc_gaf_aracart03",
+   "tier": "billboard"
+  },
+  "aracart03a": {
+   "height": 0,
+   "sprite": "aramiscdead_gaf_aracart03a",
+   "tier": "decal"
+  },
+  "aracart04": {
+   "height": 62,
+   "sprite": "aramisc_gaf_aracart04",
+   "tier": "billboard"
+  },
+  "aracart05": {
+   "height": 94,
+   "sprite": "aramisc_gaf_aracart05",
+   "tier": "billboard"
+  },
+  "aracrop01": {
+   "height": 68,
+   "sprite": "aracrop_gaf_aracrop01",
+   "tier": "billboard"
+  },
+  "aracrop02": {
+   "height": 74,
+   "sprite": "aracrop_gaf_aracrop02",
+   "tier": "billboard"
+  },
+  "aracrop03": {
+   "height": 88,
+   "sprite": "aracrop_gaf_aracrop03",
+   "tier": "billboard"
+  },
+  "aracrop04": {
+   "height": 70,
+   "sprite": "aracrop_gaf_aracrop04",
+   "tier": "decal"
+  },
+  "aracrop05": {
+   "height": 70,
+   "sprite": "aracrop_gaf_aracrop05",
+   "tier": "decal"
+  },
+  "aracrop06": {
+   "height": 70,
+   "sprite": "aracrop_gaf_aracrop06",
+   "tier": "decal"
+  },
+  "aracrop07": {
+   "height": 76,
+   "sprite": "aracrop_gaf_aracrop07",
+   "tier": "billboard"
+  },
+  "aracrop07a": {
+   "height": 0,
+   "sprite": "aracropdead_gaf_aracrop07a",
+   "tier": "decal"
+  },
+  "aracrop08": {
+   "height": 76,
+   "sprite": "aracrop_gaf_aracrop08",
+   "tier": "billboard"
+  },
+  "aracrop08a": {
+   "height": 0,
+   "sprite": "aracropdead_gaf_aracrop08a",
+   "tier": "decal"
+  },
+  "aracrop09": {
+   "height": 48,
+   "sprite": "aracrop_gaf_aracrop09",
+   "tier": "billboard"
+  },
+  "aracrop10": {
+   "height": 48,
+   "sprite": "aracrop_gaf_aracrop10",
+   "tier": "billboard"
+  },
+  "aracrop11": {
+   "height": 56,
+   "sprite": "aracrop_gaf_aracrop11",
+   "tier": "billboard"
+  },
+  "aracrop12": {
+   "height": 56,
+   "sprite": "aracrop_gaf_aracrop12",
+   "tier": "billboard"
+  },
+  "aracrop13": {
+   "height": 64,
+   "sprite": "aracrop_gaf_aracrop13",
+   "tier": "billboard"
+  },
+  "aracrop14": {
+   "height": 64,
+   "sprite": "aracrop_gaf_aracrop14",
+   "tier": "decal"
+  },
+  "aracrop15": {
+   "height": 64,
+   "sprite": "aracrop_gaf_aracrop15",
+   "tier": "decal"
+  },
+  "aracrop16": {
+   "height": 56,
+   "sprite": "aracrop_gaf_aracrop16",
+   "tier": "billboard"
+  },
+  "aracrop17": {
+   "height": 66,
+   "sprite": "aracrop_gaf_aracrop17",
+   "tier": "billboard"
+  },
+  "aracrop18": {
+   "height": 66,
+   "sprite": "aracrop_gaf_aracrop18",
+   "tier": "billboard"
+  },
+  "aracrop19": {
+   "height": 82,
+   "sprite": "aracrop_gaf_aracrop19",
+   "tier": "billboard"
+  },
+  "arafence01": {
+   "height": 20,
+   "sprite": "aramisc2_gaf_arafence01",
+   "tier": "billboard"
+  },
+  "arafence02": {
+   "height": 20,
+   "sprite": "aramisc2_gaf_arafence02",
+   "tier": "billboard"
+  },
+  "arafence03": {
+   "height": 20,
+   "sprite": "aramisc2_gaf_arafence03",
+   "tier": "billboard"
+  },
+  "arafence04": {
+   "height": 20,
+   "sprite": "aramisc2_gaf_arafence04",
+   "tier": "billboard"
+  },
+  "arafence05": {
+   "height": 20,
+   "sprite": "aramisc2_gaf_arafence05",
+   "tier": "billboard"
+  },
+  "arafount01": {
+   "height": 50,
+   "sprite": "aramisc_gaf_arafount01",
+   "tier": "billboard"
+  },
+  "arahenge01": {
+   "height": 74,
+   "model": "aramana_gaf_arahenge01",
+   "tier": "model3d"
+  },
+  "arahenge02": {
+   "height": 90,
+   "sprite": "aramana_gaf_arahenge02",
+   "tier": "billboard"
+  },
+  "arahenge03": {
+   "height": 76,
+   "sprite": "aramana_gaf_arahenge03",
+   "tier": "billboard"
+  },
+  "arahenge04": {
+   "height": 66,
+   "model": "aramana_gaf_arahenge04",
+   "tier": "model3d"
+  },
+  "arahenge05": {
+   "height": 50,
+   "sprite": "aramana_gaf_arahenge05",
+   "tier": "billboard"
+  },
+  "arahenge06": {
+   "height": 80,
+   "sprite": "aramana_gaf_arahenge06",
+   "tier": "billboard"
+  },
+  "arahenge07": {
+   "height": 50,
+   "model": "aramana_gaf_arahenge07",
+   "tier": "model3d"
+  },
+  "arahenge08": {
+   "height": 72,
+   "sprite": "aramana_gaf_arahenge08",
+   "tier": "billboard"
+  },
+  "arahenge09": {
+   "height": 88,
+   "model": "aramana_gaf_arahenge09",
+   "tier": "model3d"
+  },
+  "arahut01": {
+   "height": 84,
+   "sprite": "arahut_gaf_arahut01",
+   "tier": "billboard"
+  },
+  "arahut02": {
+   "height": 86,
+   "sprite": "arahut_gaf_arahut02",
+   "tier": "billboard"
+  },
+  "arahut03": {
+   "height": 134,
+   "sprite": "arahut_gaf_arahut03",
+   "tier": "billboard"
+  },
+  "arahut04": {
+   "height": 120,
+   "sprite": "arahut_gaf_arahut04",
+   "tier": "billboard"
+  },
+  "arahut05": {
+   "height": 96,
+   "sprite": "arahut_gaf_arahut05",
+   "tier": "billboard"
+  },
+  "arahut07": {
+   "height": 84,
+   "sprite": "arahut_gaf_arahut07",
+   "tier": "billboard"
+  },
+  "arahut08": {
+   "height": 110,
+   "sprite": "arahut_gaf_arahut08",
+   "tier": "billboard"
+  },
+  "arahut09": {
+   "height": 80,
+   "sprite": "arahut_gaf_arahut09",
+   "tier": "billboard"
+  },
+  "arahut10": {
+   "height": 92,
+   "sprite": "arahut_gaf_arahut10",
+   "tier": "billboard"
+  },
+  "arahut11": {
+   "height": 180,
+   "sprite": "arahut_gaf_arahut11",
+   "tier": "billboard"
+  },
+  "arahut12": {
+   "height": 200,
+   "sprite": "arahut_gaf_arahut12",
+   "tier": "billboard"
+  },
+  "araivy01": {
+   "height": 0,
+   "sprite": "aramisc_gaf_araivy01",
+   "tier": "decal"
+  },
+  "araivy02": {
+   "height": 0,
+   "sprite": "aramisc_gaf_araivy02",
+   "tier": "decal"
+  },
+  "araivy03": {
+   "height": 0,
+   "sprite": "aramisc_gaf_araivy03",
+   "tier": "decal"
+  },
+  "aramana01": {
+   "height": 0,
+   "sprite": "aramana_gaf_aramana01",
+   "tier": "decal"
+  },
+  "aramana02": {
+   "height": 0,
+   "sprite": "aramana_gaf_aramana02",
+   "tier": "decal"
+  },
+  "aramana03": {
+   "height": 0,
+   "sprite": "aramana_gaf_aramana03",
+   "tier": "decal"
+  },
+  "ararock01": {
+   "height": 14,
+   "sprite": "ararock_gaf_ararock01",
+   "tier": "decal"
+  },
+  "ararock02": {
+   "height": 30,
+   "sprite": "ararock_gaf_ararock02",
+   "tier": "billboard"
+  },
+  "ararock03": {
+   "height": 60,
+   "sprite": "ararock_gaf_ararock03",
+   "tier": "billboard"
+  },
+  "ararock04": {
+   "height": 60,
+   "sprite": "ararock_gaf_ararock04",
+   "tier": "billboard"
+  },
+  "ararock05": {
+   "height": 50,
+   "sprite": "ararock_gaf_ararock05",
+   "tier": "billboard"
+  },
+  "ararock06": {
+   "height": 100,
+   "sprite": "ararock_gaf_ararock06",
+   "tier": "billboard"
+  },
+  "ararock07": {
+   "height": 120,
+   "sprite": "ararock_gaf_ararock07",
+   "tier": "billboard"
+  },
+  "aratow01a": {
+   "height": 100,
+   "sprite": "aratow_gaf_aratow01a",
+   "tier": "billboard"
+  },
+  "aratow02": {
+   "height": 200,
+   "sprite": "aratow_gaf_aratow02",
+   "tier": "billboard"
+  },
+  "aratow03": {
+   "height": 200,
+   "sprite": "aratow_gaf_aratow03",
+   "tier": "billboard"
+  },
+  "aratow04": {
+   "height": 200,
+   "sprite": "aratow_gaf_aratow04",
+   "tier": "billboard"
+  },
+  "aratow04a": {
+   "height": 100,
+   "sprite": "aratow_gaf_aratow04a",
+   "tier": "billboard"
+  },
+  "aratree01": {
+   "height": 226,
+   "sprite": "aratree_gaf_aratree01",
+   "tier": "billboard"
+  },
+  "aratree01a": {
+   "height": 224,
+   "sprite": "aratreea_gaf_aratree01a",
+   "tier": "billboard"
+  },
+  "aratree02": {
+   "height": 254,
+   "sprite": "aratree_gaf_aratree02",
+   "tier": "billboard"
+  },
+  "aratree02a": {
+   "height": 254,
+   "sprite": "aratreea_gaf_aratree02a",
+   "tier": "billboard"
+  },
+  "aratree03": {
+   "height": 254,
+   "sprite": "aratree_gaf_aratree03",
+   "tier": "billboard"
+  },
+  "aratree03a": {
+   "height": 254,
+   "sprite": "aratreea_gaf_aratree03a",
+   "tier": "billboard"
+  },
+  "aratree04": {
+   "height": 140,
+   "model": "aratree_gaf_aratree04",
+   "tier": "model3d"
+  },
+  "aratree04a": {
+   "height": 140,
+   "sprite": "aratreea_gaf_aratree04a",
+   "tier": "billboard"
+  },
+  "aratree05": {
+   "height": 140,
+   "sprite": "aratree_gaf_aratree05",
+   "tier": "billboard"
+  },
+  "aratree06": {
+   "height": 130,
+   "sprite": "aratree_gaf_aratree06",
+   "tier": "billboard"
+  },
+  "aratree07": {
+   "height": 56,
+   "sprite": "aratree_gaf_aratree07",
+   "tier": "billboard"
+  },
+  "aratree08": {
+   "height": 76,
+   "sprite": "aratree_gaf_aratree08",
+   "tier": "billboard"
+  },
+  "aratree09": {
+   "height": 92,
+   "sprite": "aratree_gaf_aratree09",
+   "tier": "billboard"
+  },
+  "aratree10": {
+   "height": 102,
+   "sprite": "aratree_gaf_aratree10",
+   "tier": "billboard"
+  },
+  "arawall01": {
+   "height": 200,
+   "sprite": "arawall_gaf_arawall01",
+   "tier": "billboard"
+  },
+  "arawall02": {
+   "height": 200,
+   "sprite": "arawall_gaf_arawall02",
+   "tier": "billboard"
+  },
+  "arawall03": {
+   "height": 200,
+   "sprite": "arawall_gaf_arawall03",
+   "tier": "billboard"
+  },
+  "arawall04": {
+   "height": 200,
+   "sprite": "arawall_gaf_arawall04",
+   "tier": "billboard"
+  },
+  "arawave03": {
+   "height": 0,
+   "sprite": "arawave_gaf_arawave03",
+   "tier": "decal"
+  },
+  "arawave05": {
+   "height": 0,
+   "sprite": "arawave_gaf_arawave05",
+   "tier": "decal"
+  },
+  "arawave06": {
+   "height": 0,
+   "sprite": "arawave_gaf_arawave06",
+   "tier": "decal"
+  },
+  "arawave07": {
+   "height": 0,
+   "sprite": "arawave_gaf_arawave07",
+   "tier": "decal"
+  },
+  "arawave11": {
+   "height": 0,
+   "sprite": "arawave_gaf_arawave11",
+   "tier": "decal"
+  },
+  "arawell01": {
+   "height": 72,
+   "sprite": "aramisc_gaf_arawell01",
+   "tier": "billboard"
+  },
+  "crebuild01": {
+   "height": 340,
+   "sprite": "crebuild_gaf_crebuild01",
+   "tier": "billboard"
+  },
+  "crehenge01": {
+   "height": 60,
+   "sprite": "cremana_gaf_crehenge01",
+   "tier": "billboard"
+  },
+  "crehenge02": {
+   "height": 60,
+   "sprite": "cremana_gaf_crehenge02",
+   "tier": "billboard"
+  },
+  "crehenge03": {
+   "height": 100,
+   "sprite": "cremana_gaf_crehenge03",
+   "tier": "billboard"
+  },
+  "crehenge04": {
+   "height": 60,
+   "sprite": "cremana_gaf_crehenge04",
+   "tier": "billboard"
+  },
+  "crehenge05": {
+   "height": 60,
+   "sprite": "cremana_gaf_crehenge05",
+   "tier": "billboard"
+  },
+  "crehenge06": {
+   "height": 60,
+   "sprite": "cremana_gaf_crehenge06",
+   "tier": "billboard"
+  },
+  "crehenge07": {
+   "height": 40,
+   "sprite": "cremana_gaf_crehenge07",
+   "tier": "billboard"
+  },
+  "crehenge08": {
+   "height": 40,
+   "sprite": "cremana_gaf_crehenge08",
+   "tier": "billboard"
+  },
+  "crehenge09": {
+   "height": 80,
+   "sprite": "cremana_gaf_crehenge09",
+   "tier": "billboard"
+  },
+  "crehenge10": {
+   "height": 40,
+   "sprite": "cremana_gaf_crehenge10",
+   "tier": "billboard"
+  },
+  "crehenge11": {
+   "height": 80,
+   "sprite": "cremana_gaf_crehenge11",
+   "tier": "billboard"
+  },
+  "crehenge12": {
+   "height": 60,
+   "sprite": "cremana_gaf_crehenge12",
+   "tier": "billboard"
+  },
+  "crehenge13": {
+   "height": 120,
+   "sprite": "cremana_gaf_crehenge13",
+   "tier": "billboard"
+  },
+  "crehenge14": {
+   "height": 110,
+   "sprite": "cremana_gaf_crehenge14",
+   "tier": "billboard"
+  },
+  "crehenge15": {
+   "height": 50,
+   "sprite": "cremana_gaf_crehenge15",
+   "tier": "billboard"
+  },
+  "crehenge16": {
+   "height": 60,
+   "sprite": "cremana_gaf_crehenge16",
+   "tier": "billboard"
+  },
+  "crehenge17": {
+   "height": 100,
+   "sprite": "cremana_gaf_crehenge17",
+   "tier": "billboard"
+  },
+  "crehenge18": {
+   "height": 50,
+   "sprite": "cremana_gaf_crehenge18",
+   "tier": "billboard"
+  },
+  "crehenge19": {
+   "height": 70,
+   "sprite": "cremana_gaf_crehenge19",
+   "tier": "decal"
+  },
+  "crehenge20": {
+   "height": 80,
+   "sprite": "cremana_gaf_crehenge20",
+   "tier": "billboard"
+  },
+  "crehenge21": {
+   "height": 40,
+   "sprite": "cremana_gaf_crehenge21",
+   "tier": "billboard"
+  },
+  "crehenge22": {
+   "height": 100,
+   "sprite": "cremana_gaf_crehenge22",
+   "tier": "billboard"
+  },
+  "crehenge23": {
+   "height": 90,
+   "sprite": "cremana_gaf_crehenge23",
+   "tier": "decal"
+  },
+  "cremana01": {
+   "height": 0,
+   "sprite": "cavmana_gaf_cremana01",
+   "tier": "decal"
+  },
+  "cremana02": {
+   "height": 0,
+   "sprite": "cavmana_gaf_cremana02",
+   "tier": "decal"
+  },
+  "cremana03": {
+   "height": 0,
+   "sprite": "cavmana_gaf_cremana03",
+   "tier": "decal"
+  },
+  "creplant01": {
+   "height": 30,
+   "sprite": "creplant_gaf_creplant01",
+   "tier": "billboard"
+  },
+  "creplant02": {
+   "height": 30,
+   "sprite": "creplant_gaf_creplant02",
+   "tier": "billboard"
+  },
+  "creplant03": {
+   "height": 30,
+   "sprite": "creplant_gaf_creplant03",
+   "tier": "billboard"
+  },
+  "crerock01": {
+   "height": 60,
+   "sprite": "crerock_gaf_crerock01",
+   "tier": "billboard"
+  },
+  "crerock02": {
+   "height": 40,
+   "sprite": "crerock_gaf_crerock02",
+   "tier": "billboard"
+  },
+  "crerock03": {
+   "height": 40,
+   "sprite": "crerock_gaf_crerock03",
+   "tier": "billboard"
+  },
+  "crerock05": {
+   "height": 46,
+   "sprite": "crerock_gaf_crerock05",
+   "tier": "billboard"
+  },
+  "crerock06": {
+   "height": 40,
+   "sprite": "crerock_gaf_crerock06",
+   "tier": "billboard"
+  },
+  "crerock07": {
+   "height": 28,
+   "sprite": "crerock_gaf_crerock07",
+   "tier": "billboard"
+  },
+  "crerock08": {
+   "height": 54,
+   "sprite": "crerock_gaf_crerock08",
+   "tier": "billboard"
+  },
+  "crerock09": {
+   "height": 30,
+   "sprite": "crerock_gaf_crerock09",
+   "tier": "billboard"
+  },
+  "crerock10": {
+   "height": 30,
+   "sprite": "crerock_gaf_crerock10",
+   "tier": "billboard"
+  },
+  "crerock12": {
+   "height": 12,
+   "sprite": "crerock_gaf_crerock12",
+   "tier": "decal"
+  },
+  "crerock13": {
+   "height": 64,
+   "sprite": "crerock_gaf_crerock13",
+   "tier": "billboard"
+  },
+  "cretree01": {
+   "height": 226,
+   "sprite": "cretree_gaf_cretree01",
+   "tier": "billboard"
+  },
+  "cretree02": {
+   "height": 254,
+   "sprite": "cretree_gaf_cretree02",
+   "tier": "billboard"
+  },
+  "cretree02a": {
+   "height": 254,
+   "sprite": "cretreea_gaf_cretree02a",
+   "tier": "billboard"
+  },
+  "cretree03": {
+   "height": 254,
+   "sprite": "cretree_gaf_cretree03",
+   "tier": "billboard"
+  },
+  "cretree04": {
+   "height": 140,
+   "sprite": "cretree_gaf_cretree04",
+   "tier": "billboard"
+  },
+  "cretree05": {
+   "height": 140,
+   "sprite": "cretree_gaf_cretree05",
+   "tier": "billboard"
+  },
+  "cretree06": {
+   "height": 130,
+   "sprite": "cretree_gaf_cretree06",
+   "tier": "billboard"
+  },
+  "cretree07": {
+   "height": 206,
+   "sprite": "cretree_gaf_cretree07",
+   "tier": "billboard"
+  },
+  "cretree07a": {
+   "height": 158,
+   "sprite": "cretreea_gaf_cretree07a",
+   "tier": "billboard"
+  },
+  "cretree08": {
+   "height": 196,
+   "sprite": "cretree_gaf_cretree08",
+   "tier": "billboard"
+  },
+  "cretree08a": {
+   "height": 166,
+   "sprite": "cretreea_gaf_cretree08a",
+   "tier": "billboard"
+  },
+  "cretree09": {
+   "height": 204,
+   "sprite": "cretree_gaf_cretree09",
+   "tier": "billboard"
+  },
+  "cretree09a": {
+   "height": 166,
+   "sprite": "cretreea_gaf_cretree09a",
+   "tier": "billboard"
+  },
+  "crewell01": {
+   "height": 30,
+   "sprite": "cremisc_gaf_crewell01",
+   "tier": "billboard"
+  },
+  "tarambjungle": {
+   "height": 0,
+   "sprite": "tarnoise_gaf_tarnoise01",
+   "tier": "decal"
+  },
+  "tarambseatown": {
+   "height": 0,
+   "sprite": "tarnoise_gaf_tarnoise01",
+   "tier": "decal"
+  },
+  "tarambspooky": {
+   "height": 0,
+   "sprite": "tarnoise_gaf_tarnoise01",
+   "tier": "decal"
+  },
+  "tarambtown": {
+   "height": 0,
+   "sprite": "tarnoise_gaf_tarnoise01",
+   "tier": "decal"
+  },
+  "tarambwaves": {
+   "height": 0,
+   "sprite": "tarnoise_gaf_tarnoise01",
+   "tier": "decal"
+  },
+  "tarambwind": {
+   "height": 0,
+   "sprite": "tarnoise_gaf_tarnoise01",
+   "tier": "decal"
+  },
+  "tarambwoodland": {
+   "height": 0,
+   "sprite": "tarnoise_gaf_tarnoise01",
+   "tier": "decal"
+  },
+  "tarbuild01a": {
+   "height": 260,
+   "sprite": "tarbuild_gaf_tarbuild01a",
+   "tier": "billboard"
+  },
+  "tarbuild01b": {
+   "height": 170,
+   "sprite": "tarbuild_gaf_tarbuild01b",
+   "tier": "billboard"
+  },
+  "tardev01": {
+   "height": 208,
+   "sprite": "tardev_gaf_tardev01",
+   "tier": "billboard"
+  },
+  "tardev01a": {
+   "height": 0,
+   "sprite": "tardevdead_gaf_tardev01a",
+   "tier": "decal"
+  },
+  "tardev02": {
+   "height": 208,
+   "sprite": "tardev_gaf_tardev02",
+   "tier": "billboard"
+  },
+  "tardev02a": {
+   "height": 0,
+   "sprite": "tardevdead_gaf_tardev02a",
+   "tier": "decal"
+  },
+  "tardev03": {
+   "height": 214,
+   "sprite": "tardev_gaf_tardev03",
+   "tier": "billboard"
+  },
+  "tardev04": {
+   "height": 214,
+   "sprite": "tardev_gaf_tardev04",
+   "tier": "billboard"
+  },
+  "tardev04b": {
+   "height": 20,
+   "sprite": "tardevdead_gaf_tardev04b",
+   "tier": "billboard"
+  },
+  "tardev05": {
+   "height": 202,
+   "sprite": "tardev_gaf_tardev05",
+   "tier": "billboard"
+  },
+  "tardev05a": {
+   "height": 148,
+   "sprite": "tardevdead_gaf_tardev05a",
+   "tier": "billboard"
+  },
+  "tardev06": {
+   "height": 214,
+   "sprite": "tardev_gaf_tardev06",
+   "tier": "billboard"
+  },
+  "tardev06a": {
+   "height": 132,
+   "sprite": "tardevdead_gaf_tardev06a",
+   "tier": "billboard"
+  },
+  "tardev06b": {
+   "height": 20,
+   "sprite": "tardevdead_gaf_tardev06b",
+   "tier": "billboard"
+  },
+  "tardev07a": {
+   "height": 15,
+   "sprite": "tardevdead_gaf_tardev07a",
+   "tier": "billboard"
+  },
+  "tardev08": {
+   "height": 84,
+   "sprite": "tardev_gaf_tardev08",
+   "tier": "billboard"
+  },
+  "tardev08a": {
+   "height": 15,
+   "sprite": "tardevdead_gaf_tardev08a",
+   "tier": "billboard"
+  },
+  "tardev09": {
+   "height": 194,
+   "sprite": "tardev_gaf_tardev09",
+   "tier": "billboard"
+  },
+  "tardev09a": {
+   "height": 0,
+   "sprite": "tardevdead_gaf_tardev09a",
+   "tier": "decal"
+  },
+  "tarhenge01": {
+   "height": 40,
+   "sprite": "tarmana_gaf_tarhenge01",
+   "tier": "billboard"
+  },
+  "tarhenge02": {
+   "height": 50,
+   "sprite": "tarmana_gaf_tarhenge02",
+   "tier": "billboard"
+  },
+  "tarhenge03": {
+   "height": 90,
+   "sprite": "tarmana_gaf_tarhenge03",
+   "tier": "billboard"
+  },
+  "tarhenge04": {
+   "height": 60,
+   "sprite": "tarmana_gaf_tarhenge04",
+   "tier": "billboard"
+  },
+  "tarhenge05": {
+   "height": 80,
+   "sprite": "tarmana_gaf_tarhenge05",
+   "tier": "billboard"
+  },
+  "tarhenge06": {
+   "height": 70,
+   "sprite": "tarmana_gaf_tarhenge06",
+   "tier": "billboard"
+  },
+  "tarhenge07": {
+   "height": 70,
+   "sprite": "tarmana_gaf_tarhenge07",
+   "tier": "billboard"
+  },
+  "tarhenge08": {
+   "height": 92,
+   "sprite": "tarmana_gaf_tarhenge08",
+   "tier": "billboard"
+  },
+  "tarhenge09": {
+   "height": 74,
+   "sprite": "tarmana_gaf_tarhenge09",
+   "tier": "billboard"
+  },
+  "tarhenge10": {
+   "height": 40,
+   "sprite": "tarmana_gaf_tarhenge10",
+   "tier": "billboard"
+  },
+  "tarhenge11": {
+   "height": 80,
+   "sprite": "tarmana_gaf_tarhenge11",
+   "tier": "billboard"
+  },
+  "tarhenge12": {
+   "height": 46,
+   "sprite": "tarmana_gaf_tarhenge12",
+   "tier": "billboard"
+  },
+  "tarhenge13": {
+   "height": 50,
+   "sprite": "tarmana_gaf_tarhenge13",
+   "tier": "billboard"
+  },
+  "tarhenge14": {
+   "height": 60,
+   "model": "tarmana_gaf_tarhenge14",
+   "tier": "model3d"
+  },
+  "tarhut01": {
+   "height": 160,
+   "sprite": "tarhut_gaf_tarhut01",
+   "tier": "billboard"
+  },
+  "tarhut01a": {
+   "height": 30,
+   "sprite": "tarhut_gaf_tarhut01a",
+   "tier": "billboard"
+  },
+  "tarhut02": {
+   "height": 100,
+   "sprite": "tarhut_gaf_tarhut02",
+   "tier": "billboard"
+  },
+  "tarhut02a": {
+   "height": 30,
+   "sprite": "tarhut_gaf_tarhut02a",
+   "tier": "billboard"
+  },
+  "tarhut03": {
+   "height": 90,
+   "sprite": "tarhut_gaf_tarhut03",
+   "tier": "billboard"
+  },
+  "tarhut03a": {
+   "height": 30,
+   "sprite": "tarhut_gaf_tarhut03a",
+   "tier": "billboard"
+  },
+  "tarhut04": {
+   "height": 116,
+   "sprite": "tarhut_gaf_tarhut04",
+   "tier": "billboard"
+  },
+  "tarhut04a": {
+   "height": 30,
+   "sprite": "tarhut_gaf_tarhut04a",
+   "tier": "billboard"
+  },
+  "tarhut05": {
+   "height": 80,
+   "sprite": "tarhut_gaf_tarhut05",
+   "tier": "billboard"
+  },
+  "tarmana01": {
+   "height": 0,
+   "sprite": "tarmana_gaf_tarmana01",
+   "tier": "decal"
+  },
+  "tarmana02": {
+   "height": 0,
+   "sprite": "tarmana_gaf_tarmana02",
+   "tier": "decal"
+  },
+  "tarmana03": {
+   "height": 0,
+   "sprite": "tarmana_gaf_tarmana03",
+   "tier": "decal"
+  },
+  "tarplant01": {
+   "height": 0,
+   "sprite": "tarplant_gaf_tarplant01",
+   "tier": "decal"
+  },
+  "tarplant01a": {
+   "height": 0,
+   "sprite": "tarplant_gaf_tarplant01a",
+   "tier": "decal"
+  },
+  "tarplant02": {
+   "height": 0,
+   "sprite": "tarplant_gaf_tarplant02",
+   "tier": "decal"
+  },
+  "tarplant02a": {
+   "height": 0,
+   "sprite": "tarplant_gaf_tarplant02a",
+   "tier": "decal"
+  },
+  "tarplant03": {
+   "height": 0,
+   "sprite": "tarplant_gaf_tarplant03",
+   "tier": "decal"
+  },
+  "tarplant03a": {
+   "height": 0,
+   "sprite": "tarplant_gaf_tarplant03a",
+   "tier": "decal"
+  },
+  "tarrock01": {
+   "height": 76,
+   "sprite": "tarrock_gaf_tarrock01",
+   "tier": "billboard"
+  },
+  "tarrock02": {
+   "height": 76,
+   "sprite": "tarrock_gaf_tarrock02",
+   "tier": "billboard"
+  },
+  "tarrock03": {
+   "height": 58,
+   "sprite": "tarrock_gaf_tarrock03",
+   "tier": "billboard"
+  },
+  "tarrock04": {
+   "height": 50,
+   "sprite": "tarrock_gaf_tarrock04",
+   "tier": "billboard"
+  },
+  "tarrock05": {
+   "height": 30,
+   "sprite": "tarrock_gaf_tarrock05",
+   "tier": "billboard"
+  },
+  "tarrock06": {
+   "height": 24,
+   "sprite": "tarrock_gaf_tarrock06",
+   "tier": "billboard"
+  },
+  "tarrock07": {
+   "height": 18,
+   "sprite": "tarrock_gaf_tarrock07",
+   "tier": "billboard"
+  },
+  "tarspire01": {
+   "height": 124,
+   "sprite": "tarspire_gaf_tarspire01",
+   "tier": "billboard"
+  },
+  "tarspire02": {
+   "height": 176,
+   "sprite": "tarspire_gaf_tarspire02",
+   "tier": "billboard"
+  },
+  "tarspire03": {
+   "height": 126,
+   "sprite": "tarspire_gaf_tarspire03",
+   "tier": "billboard"
+  },
+  "tarspire04": {
+   "height": 72,
+   "sprite": "tarspire_gaf_tarspire04",
+   "tier": "billboard"
+  },
+  "tarspire05": {
+   "height": 60,
+   "sprite": "tarspire_gaf_tarspire05",
+   "tier": "billboard"
+  },
+  "tarspire06": {
+   "height": 102,
+   "sprite": "tarspire_gaf_tarspire06",
+   "tier": "billboard"
+  },
+  "tarspire07": {
+   "height": 204,
+   "sprite": "tarspire_gaf_tarspire07",
+   "tier": "billboard"
+  },
+  "tarspire08": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire08",
+   "tier": "billboard"
+  },
+  "tarspire09": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire09",
+   "tier": "billboard"
+  },
+  "tarspire10": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire10",
+   "tier": "billboard"
+  },
+  "tarspire11": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire11",
+   "tier": "billboard"
+  },
+  "tarspire12": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire12",
+   "tier": "billboard"
+  },
+  "tarspire13": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire13",
+   "tier": "billboard"
+  },
+  "tarspire14": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire14",
+   "tier": "billboard"
+  },
+  "tarspire15": {
+   "height": 62,
+   "sprite": "tarspire_gaf_tarspire15",
+   "tier": "billboard"
+  },
+  "tartower01": {
+   "height": 198,
+   "sprite": "tarwall_gaf_tartower01",
+   "tier": "billboard"
+  },
+  "tartower01a": {
+   "height": 128,
+   "sprite": "tarwall_gaf_tartower01a",
+   "tier": "billboard"
+  },
+  "tartower01b": {
+   "height": 0,
+   "sprite": "tarwall_gaf_tartower01b",
+   "tier": "decal"
+  },
+  "tartower02a": {
+   "height": 128,
+   "sprite": "tarwall_gaf_tartower02a",
+   "tier": "billboard"
+  },
+  "tartower02b": {
+   "height": 0,
+   "sprite": "tarwall_gaf_tartower02b",
+   "tier": "decal"
+  },
+  "tartree01": {
+   "height": 160,
+   "sprite": "tartree_gaf_tartree01",
+   "tier": "billboard"
+  },
+  "tartree02": {
+   "height": 196,
+   "sprite": "tartree_gaf_tartree02",
+   "tier": "billboard"
+  },
+  "tartree03": {
+   "height": 174,
+   "sprite": "tartree_gaf_tartree03",
+   "tier": "billboard"
+  },
+  "tartree04": {
+   "height": 184,
+   "model": "tartree_gaf_tartree04",
+   "tier": "model3d"
+  },
+  "tartree05": {
+   "height": 196,
+   "model": "tartree_gaf_tartree05",
+   "tier": "model3d"
+  },
+  "tartree06": {
+   "height": 196,
+   "sprite": "tartree_gaf_tartree06",
+   "tier": "billboard"
+  },
+  "tartree07": {
+   "height": 126,
+   "sprite": "tartree_gaf_tartree07",
+   "tier": "billboard"
+  },
+  "tartree08": {
+   "height": 122,
+   "sprite": "tartree_gaf_tartree08",
+   "tier": "billboard"
+  },
+  "tartree09": {
+   "height": 140,
+   "sprite": "tartree_gaf_tartree09",
+   "tier": "billboard"
+  },
+  "tartreesmudge01": {
+   "height": 0,
+   "sprite": "tartree_gaf_tartreesmudge01",
+   "tier": "decal"
+  },
+  "tarwall01a": {
+   "height": 100,
+   "sprite": "tarwall_gaf_tarwall01a",
+   "tier": "billboard"
+  },
+  "tarwall01b": {
+   "height": 0,
+   "sprite": "tarwall_gaf_tarwall01b",
+   "tier": "decal"
+  },
+  "tarwall02a": {
+   "height": 88,
+   "sprite": "tarwall_gaf_tarwall02a",
+   "tier": "billboard"
+  },
+  "tarwall02b": {
+   "height": 0,
+   "sprite": "tarwall_gaf_tarwall02b",
+   "tier": "decal"
+  },
+  "tarwave01": {
+   "height": 0,
+   "sprite": "tarwave_gaf_tarwave01",
+   "tier": "decal"
+  },
+  "tarwave05": {
+   "height": 0,
+   "sprite": "tarwave_gaf_tarwave05",
+   "tier": "decal"
+  },
+  "tarwave06": {
+   "height": 0,
+   "sprite": "tarwave_gaf_tarwave06",
+   "tier": "decal"
+  },
+  "tarwave09": {
+   "height": 0,
+   "sprite": "tarwave_gaf_tarwave09",
+   "tier": "decal"
+  },
+  "tarwave11": {
+   "height": 0,
+   "sprite": "tarwave_gaf_tarwave11",
+   "tier": "decal"
+  },
+  "tarwave15": {
+   "height": 0,
+   "sprite": "tarwave_gaf_tarwave15",
+   "tier": "decal"
+  },
+  "veralt01": {
+   "height": 72,
+   "sprite": "vermisc_gaf_veralt01",
+   "tier": "billboard"
+  },
+  "verambjungle": {
+   "height": 0,
+   "sprite": "cavnoise_gaf_cavnoise01",
+   "tier": "decal"
+  },
+  "verambseatown": {
+   "height": 0,
+   "sprite": "cavnoise_gaf_cavnoise01",
+   "tier": "decal"
+  },
+  "verambspooky": {
+   "height": 0,
+   "sprite": "cavnoise_gaf_cavnoise01",
+   "tier": "decal"
+  },
+  "verambtown": {
+   "height": 0,
+   "sprite": "cavnoise_gaf_cavnoise01",
+   "tier": "decal"
+  },
+  "verambwaves": {
+   "height": 0,
+   "sprite": "cavnoise_gaf_cavnoise01",
+   "tier": "decal"
+  },
+  "verambwind": {
+   "height": 0,
+   "sprite": "cavnoise_gaf_cavnoise01",
+   "tier": "decal"
+  },
+  "verambwoodland": {
+   "height": 0,
+   "sprite": "cavnoise_gaf_cavnoise01",
+   "tier": "decal"
+  },
+  "verbuild01": {
+   "height": 200,
+   "sprite": "verbuild_gaf_verbuild01",
+   "tier": "billboard"
+  },
+  "verbuild02": {
+   "height": 180,
+   "sprite": "verbuild_gaf_verbuild02",
+   "tier": "billboard"
+  },
+  "verbuild03": {
+   "height": 300,
+   "sprite": "verbuild_gaf_verbuild03",
+   "tier": "billboard"
+  },
+  "verbuild04": {
+   "height": 180,
+   "sprite": "verbuild_gaf_verbuild04",
+   "tier": "billboard"
+  },
+  "verbuild05": {
+   "height": 200,
+   "sprite": "verbuild_gaf_verbuild05",
+   "tier": "billboard"
+  },
+  "verbuild07": {
+   "height": 220,
+   "sprite": "verbuild_gaf_verbuild07",
+   "tier": "billboard"
+  },
+  "verfence01": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence01",
+   "tier": "billboard"
+  },
+  "verfence02": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence02",
+   "tier": "billboard"
+  },
+  "verfence03": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence03",
+   "tier": "billboard"
+  },
+  "verfence04": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence04",
+   "tier": "billboard"
+  },
+  "verfence05": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence05",
+   "tier": "billboard"
+  },
+  "verfence06": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence06",
+   "tier": "billboard"
+  },
+  "verfence07": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence07",
+   "tier": "billboard"
+  },
+  "verfence08": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence08",
+   "tier": "billboard"
+  },
+  "verfence09": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence09",
+   "tier": "billboard"
+  },
+  "verfence10": {
+   "height": 30,
+   "sprite": "verfence_gaf_verfence10",
+   "tier": "billboard"
+  },
+  "vergrass01": {
+   "height": 0,
+   "sprite": "vergrass_gaf_vergrass01",
+   "tier": "decal"
+  },
+  "vergrass02": {
+   "height": 0,
+   "sprite": "vergrass_gaf_vergrass02",
+   "tier": "decal"
+  },
+  "vergrass03": {
+   "height": 0,
+   "sprite": "vergrass_gaf_vergrass03",
+   "tier": "decal"
+  },
+  "vergrass04": {
+   "height": 0,
+   "sprite": "vergrass_gaf_vergrass04",
+   "tier": "decal"
+  },
+  "vergrass05": {
+   "height": 0,
+   "sprite": "vergrass_gaf_vergrass05",
+   "tier": "decal"
+  },
+  "vergrass06": {
+   "height": 0,
+   "sprite": "vergrass_gaf_vergrass06",
+   "tier": "decal"
+  },
+  "verhenge01": {
+   "height": 104,
+   "sprite": "vermana_gaf_verhenge01",
+   "tier": "billboard"
+  },
+  "verhenge01b": {
+   "height": 104,
+   "sprite": "vermana_gaf_verhen01b",
+   "tier": "billboard"
+  },
+  "verhenge02": {
+   "height": 80,
+   "sprite": "vermana_gaf_verhenge02",
+   "tier": "billboard"
+  },
+  "verhenge03": {
+   "height": 40,
+   "sprite": "vermana_gaf_verhenge03",
+   "tier": "billboard"
+  },
+  "verhenge04": {
+   "height": 96,
+   "sprite": "vermana_gaf_verhenge04",
+   "tier": "billboard"
+  },
+  "verhenge05": {
+   "height": 70,
+   "sprite": "vermana_gaf_verhenge05",
+   "tier": "billboard"
+  },
+  "verhenge05b": {
+   "height": 70,
+   "sprite": "vermana_gaf_verhen05b",
+   "tier": "billboard"
+  },
+  "verhenge06": {
+   "height": 80,
+   "sprite": "vermana_gaf_verhenge06",
+   "tier": "billboard"
+  },
+  "verhenge07": {
+   "height": 60,
+   "sprite": "vermana_gaf_verhenge07",
+   "tier": "billboard"
+  },
+  "verhenge08": {
+   "height": 72,
+   "sprite": "vermana_gaf_verhenge08",
+   "tier": "billboard"
+  },
+  "verhenge09": {
+   "height": 60,
+   "model": "vermana_gaf_verhenge09",
+   "tier": "model3d"
+  },
+  "verhenge10": {
+   "height": 130,
+   "sprite": "vermana_gaf_verhenge10",
+   "tier": "billboard"
+  },
+  "verhenge11": {
+   "height": 124,
+   "model": "vermana_gaf_verhenge11",
+   "tier": "model3d"
+  },
+  "verhut01": {
+   "height": 120,
+   "sprite": "verhut_gaf_verhut01",
+   "tier": "billboard"
+  },
+  "verhut02": {
+   "height": 110,
+   "sprite": "verhut_gaf_verhut02",
+   "tier": "billboard"
+  },
+  "verhut03": {
+   "height": 100,
+   "sprite": "verhut_gaf_verhut03",
+   "tier": "billboard"
+  },
+  "verhut04": {
+   "height": 100,
+   "sprite": "verhut_gaf_verhut04",
+   "tier": "billboard"
+  },
+  "verhut05": {
+   "height": 120,
+   "sprite": "verhut_gaf_verhut05",
+   "tier": "billboard"
+  },
+  "verhut06": {
+   "height": 120,
+   "sprite": "verhut_gaf_verhut06",
+   "tier": "billboard"
+  },
+  "verhut07": {
+   "height": 120,
+   "sprite": "verhut_gaf_verhut07",
+   "tier": "billboard"
+  },
+  "verhut08": {
+   "height": 120,
+   "sprite": "verhut_gaf_verhut08",
+   "tier": "billboard"
+  },
+  "verhut09": {
+   "height": 120,
+   "sprite": "verhut_gaf_verhut09",
+   "tier": "billboard"
+  },
+  "verhut10": {
+   "height": 120,
+   "sprite": "verhut_gaf_verhut10",
+   "tier": "billboard"
+  },
+  "verlamp01": {
+   "height": 170,
+   "sprite": "vermisc_gaf_verlamp01",
+   "tier": "billboard"
+  },
+  "verlamp02": {
+   "height": 140,
+   "sprite": "vermisc_gaf_verlamp02",
+   "tier": "billboard"
+  },
+  "verlamp02a": {
+   "height": 60,
+   "sprite": "vermisc_gaf_verlamp02a",
+   "tier": "billboard"
+  },
+  "vermana01": {
+   "height": 0,
+   "sprite": "vermana_gaf_vermana01",
+   "tier": "decal"
+  },
+  "vermana02": {
+   "height": 0,
+   "sprite": "vermana_gaf_vermana02",
+   "tier": "decal"
+  },
+  "vermana03": {
+   "height": 0,
+   "sprite": "vermana_gaf_vermana03",
+   "tier": "decal"
+  },
+  "verock01": {
+   "height": 16,
+   "sprite": "verock_gaf_verock01",
+   "tier": "billboard"
+  },
+  "verock02": {
+   "height": 16,
+   "sprite": "verock_gaf_verock02",
+   "tier": "billboard"
+  },
+  "verock03": {
+   "height": 60,
+   "sprite": "verock_gaf_verock03",
+   "tier": "billboard"
+  },
+  "verock04": {
+   "height": 80,
+   "sprite": "verock_gaf_verock04",
+   "tier": "billboard"
+  },
+  "verock05": {
+   "height": 50,
+   "sprite": "verock_gaf_verock05",
+   "tier": "billboard"
+  },
+  "verock06": {
+   "height": 66,
+   "sprite": "verock_gaf_verock06",
+   "tier": "billboard"
+  },
+  "verock07": {
+   "height": 76,
+   "sprite": "verock_gaf_verock07",
+   "tier": "billboard"
+  },
+  "verplant01": {
+   "height": 0,
+   "sprite": "vergrass_gaf_verplant01",
+   "tier": "decal"
+  },
+  "verplant02": {
+   "height": 0,
+   "sprite": "vergrass_gaf_verplant02",
+   "tier": "decal"
+  },
+  "verplant03": {
+   "height": 0,
+   "sprite": "vergrass_gaf_verplant03",
+   "tier": "decal"
+  },
+  "versand01": {
+   "height": 0,
+   "sprite": "vergrass_gaf_versand01",
+   "tier": "decal"
+  },
+  "versand02": {
+   "height": 0,
+   "sprite": "vergrass_gaf_versand02",
+   "tier": "decal"
+  },
+  "versand03": {
+   "height": 0,
+   "sprite": "vergrass_gaf_versand03",
+   "tier": "decal"
+  },
+  "versand06": {
+   "height": 0,
+   "sprite": "vergrass_gaf_versand06",
+   "tier": "decal"
+  },
+  "vertree01": {
+   "height": 300,
+   "sprite": "vertree_gaf_vertree01",
+   "tier": "billboard"
+  },
+  "vertree02": {
+   "height": 250,
+   "sprite": "vertree_gaf_vertree02",
+   "tier": "billboard"
+  },
+  "vertree03": {
+   "height": 300,
+   "model": "vertree_gaf_vertree03",
+   "tier": "model3d"
+  },
+  "vertree04": {
+   "height": 300,
+   "sprite": "vertree_gaf_vertree04",
+   "tier": "billboard"
+  },
+  "vertree05": {
+   "height": 300,
+   "sprite": "vertree_gaf_vertree05",
+   "tier": "billboard"
+  },
+  "vertree06": {
+   "height": 300,
+   "model": "vertree_gaf_vertree06",
+   "tier": "model3d"
+  },
+  "vertree07": {
+   "height": 300,
+   "model": "vertree_gaf_vertree07",
+   "tier": "model3d"
+  },
+  "vertree08": {
+   "height": 300,
+   "sprite": "vertree_gaf_vertree08",
+   "tier": "billboard"
+  },
+  "vertree09": {
+   "height": 300,
+   "sprite": "vertree_gaf_vertree09",
+   "tier": "billboard"
+  },
+  "verwave01": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave01",
+   "tier": "decal"
+  },
+  "verwave02": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave02",
+   "tier": "decal"
+  },
+  "verwave03": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave03",
+   "tier": "decal"
+  },
+  "verwave05": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave05",
+   "tier": "decal"
+  },
+  "verwave06": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave06",
+   "tier": "decal"
+  },
+  "verwave07": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave07",
+   "tier": "decal"
+  },
+  "verwave08": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave08",
+   "tier": "decal"
+  },
+  "verwave09": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave09",
+   "tier": "decal"
+  },
+  "verwave10": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave10",
+   "tier": "decal"
+  },
+  "verwave13": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave13",
+   "tier": "decal"
+  },
+  "verwave14": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave14",
+   "tier": "decal"
+  },
+  "verwave15": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave15",
+   "tier": "decal"
+  },
+  "verwave16": {
+   "height": 0,
+   "sprite": "verwave_gaf_verwave16",
+   "tier": "decal"
+  },
+  "zomambwaves": {
+   "height": 0,
+   "sprite": "zonnoise_gaf_zonnoise01",
+   "tier": "decal"
+  },
+  "zonambjungle": {
+   "height": 0,
+   "sprite": "zonnoise_gaf_zonnoise01",
+   "tier": "decal"
+  },
+  "zonambseatown": {
+   "height": 0,
+   "sprite": "zonnoise_gaf_zonnoise01",
+   "tier": "decal"
+  },
+  "zonambspooky": {
+   "height": 0,
+   "sprite": "zonnoise_gaf_zonnoise01",
+   "tier": "decal"
+  },
+  "zonambtown": {
+   "height": 0,
+   "sprite": "zonnoise_gaf_zonnoise01",
+   "tier": "decal"
+  },
+  "zonambwind": {
+   "height": 0,
+   "sprite": "zonnoise_gaf_zonnoise01",
+   "tier": "decal"
+  },
+  "zonambwoodland": {
+   "height": 0,
+   "sprite": "zonnoise_gaf_zonnoise01",
+   "tier": "decal"
+  },
+  "zonfire01": {
+   "height": 50,
+   "sprite": "zonmisc_gaf_zonfire01",
+   "tier": "billboard"
+  },
+  "zonfire02": {
+   "height": 50,
+   "sprite": "zonmisc_gaf_zonfire02",
+   "tier": "billboard"
+  },
+  "zonfired01": {
+   "height": 25,
+   "sprite": "zonmisc_gaf_zonfired01",
+   "tier": "billboard"
+  },
+  "zonfired02": {
+   "height": 50,
+   "sprite": "zonmisc_gaf_zonfired02",
+   "tier": "billboard"
+  },
+  "zongrass01": {
+   "height": 0,
+   "sprite": "zongrass_gaf_zongrass01",
+   "tier": "decal"
+  },
+  "zongrass02": {
+   "height": 0,
+   "sprite": "zongrass_gaf_zongrass02",
+   "tier": "decal"
+  },
+  "zongrass03": {
+   "height": 0,
+   "sprite": "zongrass_gaf_zongrass03",
+   "tier": "decal"
+  },
+  "zongrass04": {
+   "height": 0,
+   "sprite": "zongrass_gaf_zongrass04",
+   "tier": "decal"
+  },
+  "zongrass05": {
+   "height": 0,
+   "sprite": "zongrass_gaf_zongrass05",
+   "tier": "decal"
+  },
+  "zonhenge01": {
+   "height": 50,
+   "sprite": "zonmana_gaf_zonhenge01",
+   "tier": "billboard"
+  },
+  "zonhenge02": {
+   "height": 70,
+   "sprite": "zonmana_gaf_zonhenge02",
+   "tier": "billboard"
+  },
+  "zonhenge03": {
+   "height": 80,
+   "sprite": "zonmana_gaf_zonhenge03",
+   "tier": "billboard"
+  },
+  "zonhenge04": {
+   "height": 60,
+   "sprite": "zonmana_gaf_zonhenge04",
+   "tier": "billboard"
+  },
+  "zonhenge05": {
+   "height": 70,
+   "sprite": "zonmana_gaf_zonhenge05",
+   "tier": "billboard"
+  },
+  "zonhenge06": {
+   "height": 50,
+   "sprite": "zonmana_gaf_zonhenge06",
+   "tier": "billboard"
+  },
+  "zonhenge07": {
+   "height": 50,
+   "sprite": "zonmana_gaf_zonhenge07",
+   "tier": "billboard"
+  },
+  "zonhenge08": {
+   "height": 100,
+   "sprite": "zonmana_gaf_zonhenge08",
+   "tier": "billboard"
+  },
+  "zonhenge09": {
+   "height": 140,
+   "sprite": "zonmana_gaf_zonhenge09",
+   "tier": "billboard"
+  },
+  "zonhenge10": {
+   "height": 94,
+   "sprite": "zonmana_gaf_zonhenge10",
+   "tier": "billboard"
+  },
+  "zonhenge11": {
+   "height": 94,
+   "sprite": "zonmana_gaf_zonhenge11",
+   "tier": "billboard"
+  },
+  "zonhut01": {
+   "height": 80,
+   "sprite": "zonhut_gaf_zonhut01",
+   "tier": "billboard"
+  },
+  "zonhut02": {
+   "height": 88,
+   "sprite": "zonhut_gaf_zonhut02",
+   "tier": "billboard"
+  },
+  "zonhut03": {
+   "height": 94,
+   "sprite": "zonhut_gaf_zonhut03",
+   "tier": "billboard"
+  },
+  "zonhut04": {
+   "height": 144,
+   "sprite": "zonhut_gaf_zonhut04",
+   "tier": "billboard"
+  },
+  "zonhut05": {
+   "height": 146,
+   "sprite": "zonhut_gaf_zonhut05",
+   "tier": "billboard"
+  },
+  "zonhut06": {
+   "height": 100,
+   "sprite": "zonhut_gaf_zonhut06",
+   "tier": "billboard"
+  },
+  "zonhut07": {
+   "height": 84,
+   "sprite": "zonhut_gaf_zonhut07",
+   "tier": "billboard"
+  },
+  "zonhut08": {
+   "height": 100,
+   "sprite": "zonhut_gaf_zonhut08",
+   "tier": "billboard"
+  },
+  "zonhut09": {
+   "height": 106,
+   "sprite": "zonhut_gaf_zonhut09",
+   "tier": "billboard"
+  },
+  "zonhut10": {
+   "height": 106,
+   "sprite": "zonhut_gaf_zonhut10",
+   "tier": "billboard"
+  },
+  "zonhut11": {
+   "height": 106,
+   "sprite": "zonhut_gaf_zonhut11",
+   "tier": "billboard"
+  },
+  "zonmana01": {
+   "height": 0,
+   "sprite": "zonmana_gaf_zonmana01",
+   "tier": "decal"
+  },
+  "zonmana02": {
+   "height": 0,
+   "sprite": "zonmana_gaf_zonmana02",
+   "tier": "decal"
+  },
+  "zonmana03": {
+   "height": 0,
+   "sprite": "zonmana_gaf_zonmana03",
+   "tier": "decal"
+  },
+  "zonoldw01": {
+   "height": 90,
+   "sprite": "zonoldw_gaf_zonoldw01",
+   "tier": "billboard"
+  },
+  "zonoldw01a": {
+   "height": 0,
+   "sprite": "zonoldw_gaf_zonoldw01a",
+   "tier": "decal"
+  },
+  "zonoldw02a": {
+   "height": 0,
+   "sprite": "zonoldw_gaf_zonoldw02a",
+   "tier": "decal"
+  },
+  "zonoldw03a": {
+   "height": 0,
+   "sprite": "zonoldw_gaf_zonoldw03a",
+   "tier": "decal"
+  },
+  "zonplant01": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant01",
+   "tier": "decal"
+  },
+  "zonplant01a": {
+   "height": 0,
+   "sprite": "zonplantdead_gaf_zonplant01a",
+   "tier": "decal"
+  },
+  "zonplant02": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant02",
+   "tier": "decal"
+  },
+  "zonplant02a": {
+   "height": 0,
+   "sprite": "zonplantdead_gaf_zonplant02a",
+   "tier": "decal"
+  },
+  "zonplant03": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant03",
+   "tier": "decal"
+  },
+  "zonplant03a": {
+   "height": 0,
+   "sprite": "zonplantdead_gaf_zonplant03a",
+   "tier": "decal"
+  },
+  "zonplant04": {
+   "height": 122,
+   "sprite": "zonplant_gaf_zonplant04",
+   "tier": "billboard"
+  },
+  "zonplant05": {
+   "height": 130,
+   "sprite": "zonplant_gaf_zonplant05",
+   "tier": "billboard"
+  },
+  "zonplant06": {
+   "height": 190,
+   "sprite": "zonplant_gaf_zonplant06",
+   "tier": "billboard"
+  },
+  "zonplant07": {
+   "height": 32,
+   "sprite": "zonplant_gaf_zonplant07",
+   "tier": "billboard"
+  },
+  "zonplant08": {
+   "height": 54,
+   "sprite": "zonplant_gaf_zonplant08",
+   "tier": "billboard"
+  },
+  "zonplant08a": {
+   "height": 0,
+   "sprite": "zonplantdead_gaf_zonplant08a",
+   "tier": "decal"
+  },
+  "zonplant09": {
+   "height": 54,
+   "sprite": "zonplant_gaf_zonplant09",
+   "tier": "billboard"
+  },
+  "zonplant10": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant10",
+   "tier": "decal"
+  },
+  "zonplant11": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant11",
+   "tier": "decal"
+  },
+  "zonplant12": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant12",
+   "tier": "decal"
+  },
+  "zonplant13": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant13",
+   "tier": "decal"
+  },
+  "zonplant14": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant14",
+   "tier": "decal"
+  },
+  "zonplant15": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant15",
+   "tier": "decal"
+  },
+  "zonplant16": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant16",
+   "tier": "decal"
+  },
+  "zonplant17": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant17",
+   "tier": "decal"
+  },
+  "zonplant18": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant18",
+   "tier": "decal"
+  },
+  "zonplant19": {
+   "height": 0,
+   "sprite": "zonplant_gaf_zonplant19",
+   "tier": "decal"
+  },
+  "zonrock01": {
+   "height": 80,
+   "sprite": "zonrock_gaf_zonrock01",
+   "tier": "billboard"
+  },
+  "zonrock02": {
+   "height": 72,
+   "sprite": "zonrock_gaf_zonrock02",
+   "tier": "billboard"
+  },
+  "zonrock03": {
+   "height": 54,
+   "sprite": "zonrock_gaf_zonrock03",
+   "tier": "billboard"
+  },
+  "zonrock04": {
+   "height": 44,
+   "sprite": "zonrock_gaf_zonrock04",
+   "tier": "billboard"
+  },
+  "zonrock05": {
+   "height": 32,
+   "sprite": "zonrock_gaf_zonrock05",
+   "tier": "billboard"
+  },
+  "zonrock06": {
+   "height": 28,
+   "sprite": "zonrock_gaf_zonrock06",
+   "tier": "billboard"
+  },
+  "zonrock07": {
+   "height": 20,
+   "sprite": "zonrock_gaf_zonrock07",
+   "tier": "billboard"
+  },
+  "zonruin04": {
+   "height": 170,
+   "sprite": "zonruin_gaf_zonruin04",
+   "tier": "billboard"
+  },
+  "zonruin10": {
+   "height": 170,
+   "sprite": "zonruin_gaf_zonruin10",
+   "tier": "billboard"
+  },
+  "zonruin12": {
+   "height": 170,
+   "sprite": "zonruin_gaf_zonruin12",
+   "tier": "decal"
+  },
+  "zonsand01": {
+   "height": 0,
+   "sprite": "zonmisc_gaf_zonsand01",
+   "tier": "decal"
+  },
+  "zonsand02": {
+   "height": 0,
+   "sprite": "zonmisc_gaf_zonsand02",
+   "tier": "decal"
+  },
+  "zonsand03": {
+   "height": 0,
+   "sprite": "zonmisc_gaf_zonsand03",
+   "tier": "decal"
+  },
+  "zonsand04": {
+   "height": 0,
+   "sprite": "zonmisc_gaf_zonsand04",
+   "tier": "decal"
+  },
+  "zonsand05": {
+   "height": 0,
+   "sprite": "zonmisc_gaf_zonsand05",
+   "tier": "decal"
+  },
+  "zontmound01": {
+   "height": 156,
+   "sprite": "zonmound_gaf_zontmound01",
+   "tier": "billboard"
+  },
+  "zontmound02": {
+   "height": 116,
+   "sprite": "zonmound_gaf_zontmound02",
+   "tier": "billboard"
+  },
+  "zontmound03": {
+   "height": 138,
+   "sprite": "zonmound_gaf_zontmound03",
+   "tier": "billboard"
+  },
+  "zontmound04": {
+   "height": 132,
+   "sprite": "zonmound_gaf_zontmound04",
+   "tier": "billboard"
+  },
+  "zontmound05": {
+   "height": 172,
+   "sprite": "zonmound_gaf_zontmound05",
+   "tier": "billboard"
+  },
+  "zontmound06": {
+   "height": 100,
+   "sprite": "zonmound_gaf_zontmound06",
+   "tier": "billboard"
+  },
+  "zontree01": {
+   "height": 122,
+   "sprite": "zontree_gaf_zontree01",
+   "tier": "billboard"
+  },
+  "zontree02": {
+   "height": 122,
+   "model": "zontree_gaf_zontree02",
+   "tier": "model3d"
+  },
+  "zontree03": {
+   "height": 150,
+   "sprite": "zontree_gaf_zontree03",
+   "tier": "billboard"
+  },
+  "zontree04": {
+   "height": 280,
+   "sprite": "zontree_gaf_zontree04",
+   "tier": "billboard"
+  },
+  "zontree05": {
+   "height": 270,
+   "sprite": "zontree_gaf_zontree05",
+   "tier": "billboard"
+  },
+  "zontree06": {
+   "height": 250,
+   "model": "zontree_gaf_zontree06",
+   "tier": "model3d"
+  },
+  "zontree201": {
+   "height": 206,
+   "model": "zontree2_gaf_zontree201",
+   "tier": "model3d"
+  },
+  "zontree202": {
+   "height": 196,
+   "model": "zontree2_gaf_zontree202",
+   "tier": "model3d"
+  },
+  "zontree203": {
+   "height": 204,
+   "sprite": "zontree2_gaf_zontree203",
+   "tier": "billboard"
+  },
+  "zontreedead04": {
+   "height": 248,
+   "sprite": "zontree_gaf_zontreedead04",
+   "tier": "billboard"
+  },
+  "zontreedead05": {
+   "height": 228,
+   "sprite": "zontree_gaf_zontreedead05",
+   "tier": "billboard"
+  },
+  "zontreedead06": {
+   "height": 246,
+   "sprite": "zontree_gaf_zontreedead06",
+   "tier": "billboard"
+  },
+  "zontreedead201": {
+   "height": 158,
+   "sprite": "zontree2_gaf_zontreedead201",
+   "tier": "billboard"
+  },
+  "zontreedead202": {
+   "height": 166,
+   "sprite": "zontree2_gaf_zontreedead202",
+   "tier": "billboard"
+  },
+  "zontreedead203": {
+   "height": 166,
+   "sprite": "zontree2_gaf_zontreedead203",
+   "tier": "billboard"
+  },
+  "zonwall02": {
+   "height": 130,
+   "sprite": "zonwall_gaf_zonwall02",
+   "tier": "billboard"
+  },
+  "zonwall05": {
+   "height": 130,
+   "sprite": "zonwall_gaf_zonwall05",
+   "tier": "billboard"
+  },
+  "zonwall06": {
+   "height": 130,
+   "sprite": "zonwall_gaf_zonwall06",
+   "tier": "billboard"
+  },
+  "zonwall07": {
+   "height": 130,
+   "sprite": "zonwall_gaf_zonwall07",
+   "tier": "billboard"
+  },
+  "zonwall08": {
+   "height": 130,
+   "sprite": "zonwall_gaf_zonwall08",
+   "tier": "billboard"
+  },
+  "zonwave01": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave01",
+   "tier": "decal"
+  },
+  "zonwave03": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave03",
+   "tier": "decal"
+  },
+  "zonwave05": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave05",
+   "tier": "decal"
+  },
+  "zonwave06": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave06",
+   "tier": "decal"
+  },
+  "zonwave07": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave07",
+   "tier": "decal"
+  },
+  "zonwave09": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave09",
+   "tier": "decal"
+  },
+  "zonwave11": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave11",
+   "tier": "decal"
+  },
+  "zonwave13": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave13",
+   "tier": "decal"
+  },
+  "zonwave14": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave14",
+   "tier": "decal"
+  },
+  "zonwave15": {
+   "height": 0,
+   "sprite": "zonwave_gaf_zonwave15",
+   "tier": "decal"
+  }
+ },
+ "game": "takingdoms"
+}
